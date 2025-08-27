@@ -1,0 +1,67 @@
+import { StyleSheet } from 'react-native';
+
+export default StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#2d3436',
+    alignItems: 'center',
+    justifyContent: 'flex-start',
+    padding: 24,
+  },
+  title: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    color: '#dfe6e9',
+    marginVertical: 24,
+    letterSpacing: 1,
+  },
+  input: {
+    width: '90%',
+    padding: 14,
+    marginVertical: 8,
+    backgroundColor: '#636e72',
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#CBD5E1',
+    fontSize: 16,
+    shadowColor: '#000',
+    shadowOpacity: 0.06,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  button: {
+    width: '90%',
+    marginVertical: 12,
+    borderRadius: 12,
+    overflow: 'hidden',
+    elevation: 2,
+  },
+  list: {
+    width: '100%',
+    marginTop: 18,
+  },
+  task: {
+    backgroundColor: '#636e72',
+    borderRadius: 12,
+    padding: 16,
+    marginVertical: 8,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    shadowColor: '#000',
+    shadowOpacity: 0.07,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  paid: {
+    color: '#00b894',
+    fontWeight: 'bold',
+  },
+  total: {
+    fontSize: 20,
+    fontWeight: 'bold',
+    color: '#3182CE',
+    marginTop: 24,
+    alignSelf: 'center',
+  },
+});
